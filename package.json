@@ -1,0 +1,34 @@
+{
+    "name": "testing-github-security-hardening",
+    "version": "1.0.0",
+    "private": "false",
+    "type": "module",
+    "scripts": {
+        "audit:workflows": "tsx src/audit-workflows.ts",
+        "security":"npm run typecheck && npm run test && npm run audit:workflows"
+    },
+    "description": "",
+    "main": "index.js",
+    "directories": {
+        "test": "tests"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/adeleyeadeyinka05-afk/testing-github-security-hardening.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/adeleyeadeyinka05-afk/testing-github-security-hardening/issues"
+    },
+    "homepage": "https://github.com/adeleyeadeyinka05-afk/testing-github-security-hardening#readme",
+    "devDependencies": {
+        "@types/js-yaml": "^4.0.9",
+        "@types/node": "^26.6.11",
+        "js-yaml": "^5.5.0",
+        "tsx": "^4.23.15",
+        "typescript": "^7.0.2",
+        "vitest": "^5.1.2"
+    }
+}
